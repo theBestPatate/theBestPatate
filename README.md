@@ -1,57 +1,98 @@
 <div align="center">
-  <img height="150" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWdlODVlY2RrdnQyZW9kNHpna25lZDl5c2dnOWJuZ3RrYm14M243aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QDjpIL6oNCVZ4qzGs7/giphy.gif"  />
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNG1xZms3Z2I5eGoxcWtpbzVoOTQ4OGt3OGtjbmM3eTV1c3AzeGkyNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/B4dt6rXq6nABilHTYM/giphy.gif" alt="hacker">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=33FF33&center=true&vCenter=true&width=720&lines=%24+whoami;theBestPatate;AI+Engineer+%26+Security+Researcher;%24+./welcome.sh;WELCOME+TO+MY+CORNER+OF+THE+INTERNET" alt="whoami" />
+
 </div>
 
+```console
+artorithme@host ~ $ pwd
+/home/artorithme
+artorithme@host ~ $ whoami
+theBestPatate
+artorithme@host ~ $ cat skills.md
+AI Engineering, Security Research, Dev Tooling
+artorithme@host ~ $ ./welcome.sh
+[########################################] 100%
 
+  WELCOME TO MY CORNER OF THE INTERNET!
 
+  Scroll down.
+```
 
+<div align="center">
 
-###
+**Currently** — AI Engineer Intern @ Opensee · Master Computer Vision,Signal & Image Processing
 
-<h1 align="center">hey there 👋</h1>
+</div>
 
-###
+## `$ tree ~/skills`
 
-<h3 align="left">👩‍💻  About Me</h3>
+```text
+skills
+├── ai-engineering
+│   ├── LLM agents & collaborative human + AI filesystems
+│   ├── deep learning pipelines
+│   └── computer vision
+├── security-research
+│   ├── RCE on AI agent sandboxes (zero-day)
+│   ├── red teaming — LLM jailbreaking, data exfiltration
+│   └── adversarial audio against STT models
+└── dev-tooling
+    ├── CLIs, compilers, tree-sitter grammars (Rust)
+    ├── static site generators (my blog runs on one I built)
+    └── Python → C transpilation for source code protection
+```
 
-###
+## `$ cat ~/experience.log`
 
-<p align="left">I'm a computer vision student with a keen interest for everything related to Linux and programming. <br><br>- 🔭 I’m currently working in robotics research.<br></p>
+```console
+[2026-03 → 2026-09]  AI Engineer Intern · Opensee — Paris
+Built and broke AI systems.
+  • RCE on major SaaS AI agent sandboxes (zero-day)
+  • Internal red teaming: data exfiltration, LLM jailbreaking
+  • Collaborative filesystem for human + AI agent workflows
+  • Browser proxy extension for backend debugging
+  • Source code protection (Python-to-C transpilation)
 
-###
+[2025-06 → 2025-08]  Robotics Research Intern · INRIA — Villers-lès-Nancy
+France's largest public robotics lab.
+  • Keyword spotting for voice-controlled robots & exoskeletons
+  • Modular TTS interface with hot-swappable backends
+  • Adversarial audio generation against STT models
+  • Real-time terminal debugging (Unicode waveform plots)
+```
 
-<h3 align="left">🛠 Language and tools</h3>
+## `$ cat ~/education.md`
 
-###
+```text
+2024 – 2026   Master · Signal & Image Processing
+              Centrale Marseille & Aix-Marseille Université — Computer Vision
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" height="40" alt="r logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nixos/nixos-original.svg" height="40" alt="nixos logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="40" alt="debian logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vim" height="40" alt="vim logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=neovim" height="40" alt="neovim logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=unreal" height="40" alt="unrealengine logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=unity" height="40" alt="unity logo"  />
+2022          Actuarial Science · DUAS
+              Probability theory, statistical analysis, risk modelling
+              + ML Engineer Certification (Codecademy)
+
+2020          PCSI · PSI (classes préparatoires)
+              Mathematics, physics, engineering — analysis, algebra,
+              probability, mechanics, thermodynamics, electromagnetism, CS
+```
+
+## `$ ls -la ~/langs`
+
+| | Lang | Why it earns disk space |
+|---|------|--------------------------|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="36"> | **R** | My favorite language. People underestimate how fantastic R is. |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36"> | **Python** | For deep learning stuff,backend dev... and breaking pyjail m
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="36"> | **Rust** | Systems programming,CLIs.
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="36"> | **Bash** | GNU/Linux,Debian, Gentoo, Nix. Terminal is home. :) |
+
+---
+
+```console
+artorithme@host ~ $ exit
+logout
+Connection to github.com closed.
+```
+<div align="center">
+
 </div>
